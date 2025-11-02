@@ -1,9 +1,3 @@
-Yes, I can absolutely organize that code description into a structured and professional **GitHub README.md** file.
-
-Here is the complete content, formatted with headings, clear instructions, and engaging language.
-
------
-
 # 🔋 KIKUSUI BIM1030 Automated Production Tester
 
 **A robust Python GUI built with CustomTkinter and PyVISA to automate quality control testing using the KIKUSUI BIM1030 Battery Impedance Meter.**
